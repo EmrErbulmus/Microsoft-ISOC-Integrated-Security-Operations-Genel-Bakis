@@ -10,6 +10,8 @@ Microsoft'un **Integrated Security Operations Center (ISOC)** yaklaşımı tam o
 
 Microsoft, ISOC'u **23 Eylül 2026** tarihinde public preview olarak duyurdu. [1]
 
+<img width="1536" height="1024" alt="Microsoft ISOC" src="https://github.com/user-attachments/assets/2e3349a3-654c-4ec4-a719-a44351844d79" />
+
 ## Neden yeni bir SOC yaklaşımına ihtiyaç var?
 
 Bir kurumda şüpheli oturum açma alarmı oluştuğunu düşünelim. Güvenlik analisti önce Microsoft Entra ID üzerinden oturum kayıtlarını, ardından Defender for Endpoint üzerinden cihaz aktivitelerini inceliyor. Olay phishing ile başladıysa Defender for Office 365 kayıtlarına da bakılması gerekiyor. Farklı güvenlik ürünlerinin logları ilişkilendirilecekse Sentinel devreye giriyor.
